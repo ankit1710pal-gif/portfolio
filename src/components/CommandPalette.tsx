@@ -54,10 +54,22 @@ export function CommandPalette({ open, onClose }: CommandPaletteProps) {
         },
       })),
       {
+        id: "nav-lab",
+        label: "Interactive Frontend Craft Lab",
+        group: "Sections",
+        hint: "Spring physics, responsive & a11y demos",
+        action: () => {
+          onClose();
+          document
+            .getElementById("craft-lab")
+            ?.scrollIntoView({ behavior: "smooth" });
+        },
+      },
+      {
         id: "nav-skills",
         label: "Technical Stack & Skills",
         group: "Sections",
-        hint: "Languages, Frameworks, AI",
+        hint: "React, Next.js, TypeScript, Tailwind",
         action: () => {
           onClose();
           document

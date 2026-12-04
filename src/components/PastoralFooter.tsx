@@ -168,13 +168,13 @@ export function PastoralFooter() {
               </h3>
               <ul className="mt-4 space-y-2.5 text-[14px] text-white/82">
                 <li>
-                  <a href="#top" className="transition-colors hover:text-white">
-                    Home
+                  <a href="#work" className="transition-colors hover:text-white">
+                    Live Prototypes
                   </a>
                 </li>
                 <li>
-                  <a href="#work" className="transition-colors hover:text-white">
-                    Case Studies
+                  <a href="#craft-lab" className="transition-colors hover:text-white">
+                    Frontend UI Lab
                   </a>
                 </li>
                 <li>
@@ -267,7 +267,7 @@ export function PastoralFooter() {
           className="inline-flex items-center gap-2 rounded-full border border-white/25 bg-black/30 px-4 py-1.5 font-mono text-[11px] text-white/92 backdrop-blur-md transition-all hover:bg-black/45"
         >
           <span className="h-1.5 w-1.5 rounded-full bg-emerald-400 animate-pulse" />
-          <span>BROADCASTING · OPEN FOR 2026 SWE &amp; AI INTERNSHIPS</span>
+          <span>BROADCASTING · OPEN FOR FRONTEND DEVELOPER ROLES &amp; INTERNSHIPS</span>
         </button>
       </div>
 

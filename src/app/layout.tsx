@@ -29,24 +29,25 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Ankit Pal — Full-Stack & AI Systems Engineer",
+  title: "Ankit Pal — Frontend Developer & UI Systems Engineer",
   description:
-    "Portfolio of Ankit Pal, Computer Science undergraduate at ABV-IIITM Gwalior building full-stack web applications, RAG document engines, and role-based platforms.",
+    "Frontend engineering portfolio of Ankit Pal — crafting fast, accessible React, Next.js, and TypeScript interfaces backed by resilient APIs and AI workflows.",
   keywords: [
     "Ankit Pal",
-    "Software Engineer",
-    "Full-Stack Developer",
+    "Frontend Developer",
+    "Frontend Engineer",
+    "React Developer",
     "Next.js",
     "TypeScript",
-    "FastAPI",
-    "RAG",
+    "Tailwind CSS",
+    "UI Engineer",
     "ABV-IIITM Gwalior",
     "Portfolio",
   ],
   openGraph: {
-    title: "Ankit Pal — Full-Stack & AI Systems Engineer",
+    title: "Ankit Pal — Frontend Developer & UI Systems Engineer",
     description:
-      "Full-stack web platforms, pgvector RAG pipelines, and AI systems built with quiet precision.",
+      "Crafting React, Next.js & TypeScript interfaces that feel effortless — with interactive product prototypes and UI craft experiments.",
     type: "website",
   },
 };

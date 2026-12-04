@@ -16,21 +16,22 @@ export interface Project {
   category: string;
   year: string;
   status: string;
+  frontendAngle: string;
   accent: string;
   shortDesc: string;
   summary: string;
   stack: string[];
+  frontendSkills: string[];
   highlights: string[];
   metrics: ProjectMetric[];
   pipeline: ProjectNode[];
-  workbenchNote: string;
-  workbenchMeta: string;
   githubUrl: string;
 }
 
 export interface SkillGroup {
   id: string;
   label: string;
+  badge: string;
   description: string;
   items: {
     name: string;
@@ -58,7 +59,7 @@ export interface HackathonItem {
 export const PROFILE = {
   name: "Ankit Pal",
   firstName: "Ankit",
-  role: "Full-Stack & AI Systems Engineer",
+  role: "Frontend Developer & UI Systems Engineer",
   tagline: "B.Tech CSE @ ABV-IIITM Gwalior",
   location: "Gwalior & New Delhi, India",
   email: "ankit1710pal@gmail.com",
@@ -67,268 +68,292 @@ export const PROFILE = {
   github: "https://github.com/ankit1710pal-gif",
   githubHandle: "ankit1710pal-gif",
   resumePath: "/Ankit-Pal-Resume.pdf",
-  availability: "Open to Software Engineering & AI Internships",
-  bio: "I'm a Computer Science undergraduate at ABV-IIITM Gwalior building full-stack web platforms and practical AI workflows — from pgvector RAG engines and hybrid document search to role-based construction systems and automated finance dashboards.",
+  availability: "Open for Frontend Engineering Internships & Roles",
+  bio: "I'm a Computer Science undergraduate at ABV-IIITM Gwalior who obsesses over crisp, fast, type-safe user interfaces — building React and Next.js applications from Figma concepts to production dashboards backed by real APIs and AI pipelines.",
 };
 
 export const PROJECTS: Project[] = [
   {
+    id: "finora",
+    name: "Finora",
+    subtitle: "AI Finance Management Dashboard",
+    category: "React Dashboard · Data Visualization",
+    year: "2025",
+    status: "Interactive Analytics UI",
+    frontendAngle: "Interactive charts, date-range filtering & AI receipt upload UX",
+    accent: "#15803D",
+    shortDesc:
+      "Responsive React & TypeScript financial dashboard with interactive spending charts, date-range filters, AI receipt scanning, CSV imports, and automated monthly digests.",
+    summary:
+      "Designed and architected a high-clarity React & TypeScript finance dashboard that transforms MongoDB aggregation pipelines, scanned receipts, and CSV imports into interactive visual analytics with zero visual clutter.",
+    stack: [
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "JWT",
+    ],
+    frontendSkills: [
+      "Interactive Charts",
+      "Date-Range State",
+      "Receipt & CSV Flows",
+      "Auth Guards",
+    ],
+    highlights: [
+      "Architected a full-stack finance management application connecting a React & TypeScript dashboard with Express.js REST APIs and MongoDB.",
+      "Developed income and expense analytics using MongoDB aggregation pipelines, interactive charts, and date-range filters to visualize spending patterns.",
+      "Integrated AI-powered receipt scanning and CSV imports for streamlined transaction entry and instant ledger feedback.",
+      "Implemented JWT-based authentication to secure user sessions and protect client routes and API endpoints.",
+      "Implemented cron-based recurring transactions and automated monthly email reports.",
+    ],
+    metrics: [
+      { label: "UI Layer", value: "React + TypeScript" },
+      { label: "Visuals", value: "Interactive Charts + Filters" },
+      { label: "Data Flow", value: "REST API + MongoDB" },
+    ],
+    pipeline: [
+      {
+        stage: "01 · Capture UI",
+        tech: "React · AI Scan · CSV",
+        detail: "Drag-and-drop receipt parsing and bulk CSV import flows with immediate validation.",
+      },
+      {
+        stage: "02 · Auth & State",
+        tech: "TypeScript · JWT",
+        detail: "Protected client sessions and typed REST API contracts across dashboard views.",
+      },
+      {
+        stage: "03 · Visual Analytics",
+        tech: "Interactive Charts",
+        detail: "Date-range filters and category breakdowns fed directly by MongoDB aggregations.",
+      },
+      {
+        stage: "04 · Scheduled Sync",
+        tech: "Cron · Email Reports",
+        detail: "Automated recurring rules and monthly financial summaries delivered on schedule.",
+      },
+    ],
+    githubUrl: "https://github.com/ankit1710pal-gif",
+  },
+  {
     id: "docsense-ai",
     name: "DocSense AI",
-    subtitle: "Document Search & AI Assistant",
-    category: "RAG Pipeline · Full-Stack AI",
+    subtitle: "Conversational Document Search Interface",
+    category: "Next.js · AI & Search UX",
     year: "2026",
-    status: "Hybrid RAG Engine",
-    accent: "#2563EB",
+    status: "Hybrid RAG Interface",
+    frontendAngle: "Conversational Q&A, hybrid search controls & inline source citations",
+    accent: "#1344B2",
     shortDesc:
-      "Full-stack document search and conversational AI assistant pairing a Next.js frontend with FastAPI, Cohere embeddings, and pgvector hybrid search.",
+      "Next.js & TypeScript conversational AI workspace pairing semantic, keyword, and hybrid search with grounded source citations powered by FastAPI and pgvector.",
     summary:
-      "Engineered a dual-service retrieval platform that ingests uploaded documents, chunks and embeds them via Cohere into PostgreSQL pgvector, and combines semantic + keyword retrieval to answer questions with grounded source citations.",
+      "Built an intuitive Next.js document intelligence workspace where users upload files, toggle seamlessly between semantic, keyword, and hybrid retrieval, and inspect AI summaries anchored to verifiable source citations.",
     stack: [
       "Next.js",
       "TypeScript",
+      "Tailwind CSS",
       "Python",
       "FastAPI",
       "PostgreSQL",
       "pgvector",
       "Cohere",
     ],
+    frontendSkills: [
+      "Conversational AI UX",
+      "Citation Highlighting",
+      "Search Mode Toggles",
+      "Document Manager",
+    ],
     highlights: [
       "Built a full-stack document search and conversational AI application connecting a Next.js frontend with FastAPI REST endpoints.",
+      "Developed semantic, keyword, and hybrid search interfaces to retrieve relevant passages from uploaded documents.",
+      "Integrated AI-generated document summaries and conversational responses with clear, inspectable source citations.",
       "Implemented a Retrieval-Augmented Generation (RAG) pipeline using document extraction, text chunking, Cohere embeddings, and pgvector similarity search.",
-      "Developed semantic, keyword, and hybrid search capabilities to retrieve relevant information from uploaded documents.",
-      "Integrated AI-generated document summaries and conversational responses with source citations.",
       "Implemented JWT authentication and PostgreSQL persistence for secure user sessions and document management.",
     ],
     metrics: [
-      { label: "Search Modes", value: "Semantic · Keyword · Hybrid" },
-      { label: "Vector Store", value: "PostgreSQL + pgvector" },
-      { label: "Embeddings", value: "Cohere + Citations" },
+      { label: "Frontend", value: "Next.js + TypeScript" },
+      { label: "Search UX", value: "Semantic · Keyword · Hybrid" },
+      { label: "Grounding", value: "Cited AI Summaries" },
     ],
     pipeline: [
       {
-        stage: "01 · Ingest & Chunk",
-        tech: "FastAPI · Python",
-        detail: "Extracts document text and splits into overlapping semantic chunks.",
+        stage: "01 · Upload & Parse",
+        tech: "Next.js · FastAPI",
+        detail: "Clean document management UI feeding server extraction and semantic chunking.",
       },
       {
-        stage: "02 · Embed & Index",
+        stage: "02 · Vector Index",
         tech: "Cohere · pgvector",
-        detail: "Generates dense vectors persisted alongside full-text indexes in PostgreSQL.",
+        detail: "Dense embeddings stored alongside lexical indexes inside PostgreSQL.",
       },
       {
-        stage: "03 · Hybrid Retrieval",
-        tech: "Vector + Keyword",
-        detail: "Ranks top passages combining cosine similarity and lexical matching.",
+        stage: "03 · Search Modes",
+        tech: "Hybrid Retrieval UI",
+        detail: "Instant mode switching between semantic similarity, exact keyword, and fused hybrid.",
       },
       {
-        stage: "04 · Cited Synthesis",
-        tech: "Next.js · JWT",
-        detail: "Streams conversational answers and summaries anchored to exact document sources.",
+        stage: "04 · Cited Answers",
+        tech: "Conversational UI",
+        detail: "Structured AI summaries and chat answers linked back to exact document snippets.",
       },
     ],
-    workbenchNote:
-      "Hybrid query resolved across 4 indexed PDFs · 3 grounded citations attached",
-    workbenchMeta: "Next.js + FastAPI · pgvector",
     githubUrl: "https://github.com/ankit1710pal-gif",
   },
   {
     id: "brick-basket",
     name: "Brick Basket",
-    subtitle: "Construction Management Platform",
-    category: "Multi-Role SaaS · RBAC",
+    subtitle: "Multi-Role Construction Platform",
+    category: "Next.js App Router · RBAC UI",
     year: "2025",
-    status: "4-Role Access Control",
+    status: "4-Role Operations App",
+    frontendAngle: "Role-adaptive Next.js views, Server Actions & Supabase photo feeds",
     accent: "#B45309",
     shortDesc:
-      "Multi-role construction operations platform built with Next.js Server Actions, Prisma ORM, PostgreSQL, and Supabase Storage for milestone & payment tracking.",
+      "Role-adaptive Next.js & TypeScript operations platform for administrators, customers, engineers, and contractors with milestone payment tracking and live photo galleries.",
     summary:
-      "Designed a structured operations platform uniting administrators, customers, site engineers, and contractors around shared project timelines, server-verified permissions, milestone payment allocations, and live progress photography.",
+      "Crafted a structured Next.js App Router workspace where four distinct user roles get tailored dashboards, type-safe Server Actions, visual milestone payment distribution, and Supabase-hosted site photography.",
     stack: [
       "Next.js",
       "TypeScript",
+      "Tailwind CSS",
       "PostgreSQL",
       "Prisma",
       "NextAuth",
       "Supabase",
     ],
+    frontendSkills: [
+      "Role-Adaptive Views",
+      "Server Actions UX",
+      "Media Upload Gallery",
+      "Milestone Progress UI",
+    ],
     highlights: [
       "Developed a construction management platform using Next.js, Server Actions, Prisma ORM, and PostgreSQL to manage projects, progress updates, and payment milestones.",
-      "Implemented NextAuth authentication and role-based access control for administrators, customers, engineers, and contractors.",
-      "Designed server-side authorization checks to restrict project information based on user roles and permissions.",
+      "Implemented NextAuth authentication and role-based access control tailoring views for administrators, customers, engineers, and contractors.",
+      "Designed server-side authorization checks paired with role-scoped UI controls to restrict project information cleanly.",
       "Developed payment allocation logic to distribute recorded payments across outstanding construction milestones.",
-      "Integrated Supabase Storage for uploading and managing construction progress photographs.",
+      "Integrated Supabase Storage for uploading, previewing, and managing construction progress photographs.",
     ],
     metrics: [
-      { label: "Access Control", value: "4 Distinct User Roles" },
-      { label: "Data Layer", value: "Prisma ORM + PostgreSQL" },
-      { label: "Media Pipeline", value: "Supabase Storage" },
+      { label: "UI Pattern", value: "4 Role-Adaptive Views" },
+      { label: "Mutations", value: "Next.js Server Actions" },
+      { label: "Media", value: "Supabase Photo Gallery" },
     ],
     pipeline: [
       {
-        stage: "01 · Auth & RBAC",
-        tech: "NextAuth · Server Checks",
-        detail: "Enforces strict server-side scopes for Admin, Customer, Engineer, and Contractor.",
+        stage: "01 · Role Views",
+        tech: "NextAuth · RBAC",
+        detail: "Adaptive navigation and view guards for Admin, Customer, Engineer, and Contractor.",
       },
       {
-        stage: "02 · Server Actions",
-        tech: "Next.js · TypeScript",
-        detail: "Type-safe mutations for project progress logs and milestone state changes.",
+        stage: "02 · Type-Safe Actions",
+        tech: "Next.js · Server Actions",
+        detail: "Zero-boilerplate mutations updating milestones and progress logs with instant revalidation.",
       },
       {
-        stage: "03 · Payment Engine",
+        stage: "03 · Payment Allocator",
         tech: "Prisma · PostgreSQL",
-        detail: "Distributes recorded payments cleanly across outstanding construction milestones.",
+        detail: "Distributes recorded payments predictably across outstanding construction milestones.",
       },
       {
-        stage: "04 · Site Media",
+        stage: "04 · Site Gallery",
         tech: "Supabase Storage",
-        detail: "Uploads, organizes, and serves timestamped construction progress photographs.",
+        detail: "Responsive image upload and visual progress timeline for field teams and clients.",
       },
     ],
-    workbenchNote:
-      "Server-side RBAC verified · Payment distributed across 3 open milestones",
-    workbenchMeta: "Next.js + Prisma · Supabase",
-    githubUrl: "https://github.com/ankit1710pal-gif",
-  },
-  {
-    id: "finora",
-    name: "Finora",
-    subtitle: "AI Finance Management Platform",
-    category: "Fintech · Analytics & Automation",
-    year: "2025",
-    status: "Automated Ledger",
-    accent: "#15803D",
-    shortDesc:
-      "Full-stack personal finance dashboard featuring MongoDB aggregation analytics, AI receipt scanning, CSV imports, cron recurring jobs, and monthly email digests.",
-    summary:
-      "Architected an end-to-end finance application pairing a clean React & TypeScript dashboard with Express REST APIs and MongoDB pipelines to turn raw receipts, CSV statements, and recurring schedules into visual cash-flow clarity.",
-    stack: [
-      "React",
-      "TypeScript",
-      "Node.js",
-      "Express.js",
-      "MongoDB",
-      "JWT",
-    ],
-    highlights: [
-      "Architected a full-stack finance management application connecting a React dashboard with Express.js REST APIs and MongoDB for transaction management.",
-      "Implemented JWT-based authentication to secure user sessions and protect application endpoints.",
-      "Developed income and expense analytics using MongoDB aggregation pipelines, interactive charts, and date-range filters to visualize spending patterns.",
-      "Integrated AI-powered receipt scanning and CSV imports for streamlined transaction management.",
-      "Implemented cron-based recurring transactions and automated monthly email reports.",
-    ],
-    metrics: [
-      { label: "Analytics", value: "MongoDB Aggregations" },
-      { label: "Ingestion", value: "AI Receipts + CSV" },
-      { label: "Automation", value: "Cron + Email Digests" },
-    ],
-    pipeline: [
-      {
-        stage: "01 · Capture",
-        tech: "AI Receipt Scan · CSV",
-        detail: "Parses line items from uploaded receipts or bulk bank CSV exports automatically.",
-      },
-      {
-        stage: "02 · Secure API",
-        tech: "Express.js · JWT",
-        detail: "Protected REST endpoints validate sessions and persist ledger entries in MongoDB.",
-      },
-      {
-        stage: "03 · Aggregate",
-        tech: "MongoDB Pipelines",
-        detail: "Computes category totals, net cash flow, and date-filtered trend analytics.",
-      },
-      {
-        stage: "04 · Automate",
-        tech: "Node Cron · Mailer",
-        detail: "Executes recurring transactions on schedule and sends monthly financial digests.",
-      },
-    ],
-    workbenchNote:
-      "Monthly report dispatched · 14 recurring rules synced · AI receipt parsed",
-    workbenchMeta: "React + Express · MongoDB",
     githubUrl: "https://github.com/ankit1710pal-gif",
   },
 ];
 
 export const STACK_RIBBON = [
+  "React.js",
   "Next.js",
   "TypeScript",
-  "React",
+  "Tailwind CSS",
+  "JavaScript",
+  "Figma",
+  "REST APIs",
   "Node.js",
   "FastAPI",
   "PostgreSQL",
   "MongoDB",
-  "pgvector",
-  "Prisma",
-  "LangChain",
-  "Cohere",
   "Supabase",
 ];
 
 export const SKILL_GROUPS: SkillGroup[] = [
   {
-    id: "languages",
-    label: "Languages",
-    description: "Systems foundations through typed web and AI backends.",
+    id: "frontend",
+    label: "Frontend & UI Systems",
+    badge: "Primary Focus",
+    description:
+      "Component architecture, responsive layouts, interactive data views, and design-to-code fidelity.",
     items: [
+      { name: "React.js", usedIn: ["finora", "brick-basket", "docsense-ai"] },
+      { name: "Next.js", usedIn: ["docsense-ai", "brick-basket"] },
       { name: "TypeScript", usedIn: ["docsense-ai", "brick-basket", "finora"] },
-      { name: "JavaScript", usedIn: ["finora", "brick-basket", "docsense-ai"] },
-      { name: "Python", usedIn: ["docsense-ai"] },
-      { name: "SQL", usedIn: ["docsense-ai", "brick-basket"] },
-      { name: "C++", usedIn: [] },
-      { name: "Java", usedIn: [] },
-      { name: "C", usedIn: [] },
+      { name: "Tailwind CSS", usedIn: ["docsense-ai", "brick-basket", "finora"] },
+      { name: "JavaScript (ES6+)", usedIn: ["finora", "brick-basket", "docsense-ai"] },
+      { name: "Figma", usedIn: ["brick-basket", "finora"] },
     ],
   },
   {
-    id: "frameworks",
-    label: "Frameworks & Libraries",
-    description: "Component-driven interfaces paired with resilient API servers.",
+    id: "backend-apis",
+    label: "APIs & Full-Stack Fluency",
+    badge: "End-to-End",
+    description:
+      "Building and integrating typed REST endpoints, Server Actions, and secure auth flows.",
     items: [
-      { name: "Next.js", usedIn: ["docsense-ai", "brick-basket"] },
-      { name: "React.js", usedIn: ["finora", "brick-basket", "docsense-ai"] },
+      { name: "REST APIs", usedIn: ["finora", "docsense-ai"] },
       { name: "Node.js", usedIn: ["finora"] },
       { name: "Express.js", usedIn: ["finora"] },
       { name: "FastAPI", usedIn: ["docsense-ai"] },
-      { name: "Tailwind CSS", usedIn: ["docsense-ai", "brick-basket", "finora"] },
-    ],
-  },
-  {
-    id: "databases",
-    label: "Databases & ORM",
-    description: "Relational schemas, document aggregations, and vector indexing.",
-    items: [
-      { name: "PostgreSQL", usedIn: ["docsense-ai", "brick-basket"] },
-      { name: "pgvector", usedIn: ["docsense-ai"] },
-      { name: "MongoDB", usedIn: ["finora"] },
-      { name: "Prisma", usedIn: ["brick-basket"] },
-      { name: "MySQL", usedIn: [] },
-    ],
-  },
-  {
-    id: "ai-auth",
-    label: "AI & Core Technologies",
-    description: "Retrieval pipelines, embeddings, and server-side security.",
-    items: [
-      { name: "RAG", usedIn: ["docsense-ai"] },
-      { name: "LangChain", usedIn: ["docsense-ai"] },
-      { name: "Cohere Embeddings", usedIn: ["docsense-ai"] },
-      { name: "REST APIs", usedIn: ["finora", "docsense-ai"] },
       { name: "JWT Authentication", usedIn: ["finora", "docsense-ai"] },
     ],
   },
   {
-    id: "tools",
-    label: "Tools & Platforms",
-    description: "Design, version control, API verification, and cloud storage.",
+    id: "data-storage",
+    label: "Data & Cloud Platforms",
+    badge: "Persistence",
+    description:
+      "Relational modeling, document aggregation pipelines, and cloud media storage.",
     items: [
+      { name: "PostgreSQL", usedIn: ["docsense-ai", "brick-basket"] },
+      { name: "Prisma", usedIn: ["brick-basket"] },
+      { name: "MongoDB", usedIn: ["finora"] },
       { name: "Supabase", usedIn: ["brick-basket"] },
-      { name: "Git", usedIn: ["docsense-ai", "brick-basket", "finora"] },
-      { name: "GitHub", usedIn: ["docsense-ai", "brick-basket", "finora"] },
+      { name: "MySQL", usedIn: [] },
+      { name: "pgvector", usedIn: ["docsense-ai"] },
+    ],
+  },
+  {
+    id: "ai-workflows",
+    label: "AI Product Engineering",
+    badge: "Applied AI",
+    description:
+      "Shipping usable AI interfaces backed by RAG retrieval and grounded citations.",
+    items: [
+      { name: "RAG Pipelines", usedIn: ["docsense-ai"] },
+      { name: "LangChain", usedIn: ["docsense-ai"] },
+      { name: "Cohere Embeddings", usedIn: ["docsense-ai"] },
+      { name: "Python", usedIn: ["docsense-ai"] },
+    ],
+  },
+  {
+    id: "core-languages",
+    label: "Systems Languages & Tooling",
+    badge: "Foundations",
+    description:
+      "Strong CS fundamentals paired with clean Git workflows and API verification.",
+    items: [
+      { name: "C++", usedIn: [] },
+      { name: "Java", usedIn: [] },
+      { name: "C", usedIn: [] },
+      { name: "SQL", usedIn: ["docsense-ai", "brick-basket"] },
+      { name: "Git & GitHub", usedIn: ["docsense-ai", "brick-basket", "finora"] },
       { name: "Postman", usedIn: ["finora", "docsense-ai"] },
-      { name: "Figma", usedIn: ["brick-basket", "finora"] },
     ],
   },
 ];
@@ -373,21 +398,21 @@ export const HACKATHONS: HackathonItem[] = [
     role: "Hackathon Participant · Shipped a Project",
     year: "2026",
     detail:
-      "Collaborated under tight time constraints to design, implement, and ship a working full-stack project end to end.",
+      "Collaborated under tight time constraints to design, build, and ship a polished, working web project end to end.",
     tag: "Shipped · 2026",
   },
   {
     name: "Adobe University Hackathon",
     role: "Participant",
     detail:
-      "Tackled product-focused engineering challenges centered on intelligent document and creative user workflows.",
-    tag: "National Challenge",
+      "Tackled product-focused frontend and engineering challenges centered on creative and document-first user workflows.",
+    tag: "Product & UI",
   },
   {
     name: "TVS Credit E.P.I.C 8.0 — IT Challenge",
     role: "IT Challenge Participant",
     detail:
-      "Competed in algorithmic problem solving and real-world fintech / enterprise systems engineering tracks.",
+      "Competed in algorithmic problem solving and real-world fintech / enterprise engineering tracks.",
     tag: "IT Track",
   },
 ];

@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import { CaseStudies } from "./CaseStudies";
 import { CommandPalette } from "./CommandPalette";
+import { FrontendLab } from "./FrontendLab";
 import { HeroSection } from "./HeroSection";
 import { JourneySection } from "./JourneySection";
 import { Navbar } from "./Navbar";
@@ -29,6 +30,7 @@ export function PortfolioShell() {
       <main>
         <HeroSection />
         <CaseStudies />
+        <FrontendLab />
         <SkillsSection />
         <JourneySection />
       </main>

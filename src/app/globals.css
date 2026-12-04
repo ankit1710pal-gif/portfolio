@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-serif: var(--font-instrument-serif), Georgia, "Times New Roman", serif;
+  --font-sans: var(--font-plus-jakarta), -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --color-ink: #131817;
+  --color-ink-muted: #52605d;
+  --color-paper: #ffffff;
+  --color-alabaster: #fafbf8;
+  --color-stone-line: #e5eae4;
+  --color-cobalt: #1344b2;
+  --color-cobalt-hover: #0e358f;
+  --color-sky-top: #4b8bd1;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #ffffff;
+  color: #131817;
+}
+
+body {
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Editorial serif display helper */
+.font-display {
+  font-family: var(--font-serif);
+  letter-spacing: -0.025em;
+}
+
+/* Gentle floating dandelion / pollen drift */
+@keyframes floatSeed {
+  0% {
+    transform: translate3d(0, 0, 0) rotate(0deg);
+    opacity: 0;
+  }
+  15% {
+    opacity: 0.75;
+  }
+  85% {
+    opacity: 0.65;
+  }
+  100% {
+    transform: translate3d(54px, -48px, 0) rotate(18deg);
+    opacity: 0;
+  }
+}
+
+.animate-seed {
+  animation: floatSeed 9s ease-in-out infinite;
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f5f7f4;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd4cc;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #9fb0a3;
+}
